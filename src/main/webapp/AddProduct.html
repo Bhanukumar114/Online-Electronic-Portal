@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Inventory</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #1d2671, #c33764);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 900px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+        overflow: hidden;
+    }
+
+    header {
+        background: #222;
+        color: white;
+        padding: 20px;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .content {
+        display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        width: 200px;
+        background: #f4f4f4;
+        padding: 20px;
+        border-right: 1px solid #ddd;
+    }
+
+    .sidebar h3 {
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .sidebar ul {
+        list-style: none;
+    }
+
+    .sidebar ul li {
+        padding: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .sidebar ul li:hover {
+        background: #ddd;
+    }
+
+    /* Main Form */
+    .main {
+        flex: 1;
+        padding: 30px;
+    }
+
+    .main h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .form-group {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 15px;
+    }
+
+    .form-group input {
+        flex: 1;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .form-group input:focus {
+        border-color: #c33764;
+        box-shadow: 0 0 5px rgba(195,55,100,0.4);
+    }
+
+    .full-width {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        padding: 12px;
+        width: 100%;
+        border: none;
+        border-radius: 25px;
+        background: #c33764;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #1d2671;
+        transform: scale(1.02);
+    }
+
+    footer {
+        text-align: center;
+        padding: 10px;
+        background: #f4f4f4;
+        font-size: 13px;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        📦 Inventory Management System
+    </header>
+
+    <div class="content">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Menu</h3>
+            <ul>
+                <li>➕ Add Product</li>
+                <li>📋 View Products</li>
+                <li>📊 Reports</li>
+                <li>⚙ Settings</li>
+            </ul>
+        </div>
+
+        <!-- Main Form -->
+        <div class="main">
+            <h2>Add New Product</h2>
+
+            <form action="aps" method="post">
+
+                <div class="form-group">
+                    <input type="text" name="pcode" placeholder="Product Code" required>
+                    <input type="text" name="pname" placeholder="Product Name" required>
+                </div>
+
+                <input type="text" class="full-width" name="pcomp" placeholder="Product Company" required>
+
+                <div class="form-group">
+                    <input type="number" name="pprice" placeholder="Price (₹)" required>
+                    <input type="number" name="pqty" placeholder="Quantity" required>
+                </div>
+
+                <button type="submit" class="btn">Add Product</button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Inventory System | Smart Product Control 🚀
+    </footer>
+
+</div>
+
+</body>
+</html>

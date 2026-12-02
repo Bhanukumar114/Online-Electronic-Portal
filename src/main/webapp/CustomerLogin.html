@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Customer Login</title>
+
+<style>
+body {
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    font-family: 'Segoe UI';
+    display:flex; justify-content:center; align-items:center;
+    height:100vh; color:white;
+}
+.card {
+    background: rgba(255,255,255,0.1);
+    padding:30px; border-radius:15px;
+    backdrop-filter: blur(10px);
+    text-align:center;
+    width:320px;
+}
+input {
+    width:90%; padding:10px; margin:10px;
+    border:none; border-radius:8px;
+}
+.btn {
+    background:#00c6ff; color:white;
+    padding:10px 20px; border:none;
+    border-radius:20px; cursor:pointer;
+}
+a { color:#ffd700; }
+</style>
+
+<script>
+function togglePwd(){
+    let p = document.getElementById("pwd");
+    p.type = p.type === "password" ? "text" : "password";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+<h2>Customer Login</h2>
+
+<form action="clogin" method="post">
+<input type="text" name="uname" placeholder="Username"><br>
+<input type="password" id="pwd" name="pword" placeholder="Password"><br>
+<input type="checkbox" onclick="togglePwd()"> Show Password<br><br>
+
+<input type="submit" value="Login" class="btn">
+</form>
+
+<br>
+<a href="CustomerRegister.html">New Customer?</a>
+</div>
+
+</body>
+</html>
